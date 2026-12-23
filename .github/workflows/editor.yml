@@ -36,7 +36,7 @@ jobs:
 
     # Restore the application to populate the obj folder with RuntimeIdentifiers
     - name: Build the application
-      run: msbuild $env:Solution_Name /p:Configuration=$env:Configuration /p:Platform=x64 /p:DebugType=none /p:DebugSymbols=false /p:SolutionDir="${{ github.workspace }}"
+      run: msbuild $env:Solution_Name /p:Configuration=$env:Configuration /p:Platform=x64 /p:DebugType=none /p:DebugSymbols=false /p:SolutionDir="${{ github.workspace }}\"
       env:
         Configuration: ${{ matrix.configuration }}
         
