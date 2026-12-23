@@ -241,6 +241,134 @@
       <Project>{51d3305b-48d0-4d4c-9d64-727185420eac}</Project>
       <Name>FrostyControls</Name>
     </ProjectReference>
+    <ProjectReference Include="..\Plugins\AtlasTexturePlugin\AtlasTexturePlugin.csproj">
+      <Project>{2C1E1655-8314-48CE-A4A9-926042987492}</Project>
+      <Name>AtlasTexturePlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\BiowareLocalizationPlugin\BiowareLocalizationPlugin.csproj">
+      <Project>{E02E0D3F-A73F-4875-B85D-2FC9144553EA}</Project>
+      <Name>BiowareLocalizationPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\BundleEditorPlugin\BundleEditorPlugin.csproj">
+      <Project>{712463CE-5B7D-4F61-B760-00012BC9174A}</Project>
+      <Name>BundleEditorPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\ChunkResExplorerPlugin\ChunkResEditorPlugin.csproj">
+      <Project>{644B0609-9B25-4D54-BDC9-E3C602487981}</Project>
+      <Name>ChunkResEditorPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\ChunkResExplorerPlugin\ChunkResExplorerPlugin.csproj">
+      <Project>{7A54F39A-7919-4F87-ADD1-5274B3F9F2F2}</Project>
+      <Name>ChunkResExplorerPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\ConnectionPlugin\ConnectionPlugin.csproj">
+      <Project>{79FBD402-C22F-482F-B289-85D7FD44DCCF}</Project>
+      <Name>ConnectionPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\ConversationPlugin\ConversationPlugin.csproj">
+      <Project>{DE2C1882-B1C0-4E96-82EF-C44BAD7618B9}</Project>
+      <Name>ConversationPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\DelayLoadBundlePlugin\DelayLoadBundlePlugin.csproj">
+      <Project>{92819366-9759-40A6-BF14-215DCB401C43}</Project>
+      <Name>DelayLoadBundlePlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\DifficultyWeaponTableDataPlugin\DifficultyWeaponTableDataPlugin.csproj">
+      <Project>{F49314ED-C795-4A39-9748-68D936B35D2C}</Project>
+      <Name>DifficultyWeaponTableDataPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\DuplicationPlugin\DuplicationPlugin.csproj">
+      <Project>{21444577-C2B3-46BE-B914-EAEF25C6331F}</Project>
+      <Name>DuplicationPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\EbxToXmlPlugin\EbxToXmlPlugin.csproj">
+      <Project>{4A4CF97E-C380-4A61-AFCA-72ADF7008E2E}</Project>
+      <Name>EbxToXmlPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\Fifa\LegacyBigFilePlugin\LegacyBigFilePlugin.csproj">
+      <Project>{3EBC36B1-024A-44EB-B0DB-607DD7FCEE6C}</Project>
+      <Name>LegacyBigFilePlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\Fifa\LegacyDatabasePlugin\LegacyDatabasePlugin.csproj">
+      <Project>{0AB616AC-7CDB-43E7-9A11-1527513D4BC1}</Project>
+      <Name>LegacyDatabasePlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\Fifa\LegacyDdsPlugin\LegacyDdsPlugin.csproj">
+      <Project>{11380487-42A8-4591-A7D1-2A8B97C2691E}</Project>
+      <Name>LegacyDdsPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\Fifa\LegacyKitPreviewPlugin\LegacyKitPreviewPlugin.csproj">
+      <Project>{A2D3114B-9FAA-4D22-9125-2C03BDE6408B}</Project>
+      <Name>LegacyKitPreviewPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\Fifa\LegacyLocalizedStringsPlugin\LegacyLocalizedStringsPlugin.csproj">
+      <Project>{32FB5181-E840-4CD9-90EF-D76272BDA860}</Project>
+      <Name>LegacyLocalizedStringsPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\Fifa\LegacyTextPlugin\LegacyTextPlugin.csproj">
+      <Project>{2D766A08-96B7-41E2-BA5B-593B41BA2C68}</Project>
+      <Name>LegacyTextPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\FsLocalizationPlugin\FsLocalizationPlugin.csproj">
+      <Project>{765493A2-5153-4A21-BE5D-B5549265DC0B}</Project>
+      <Name>FsLocalizationPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\IesResourcePlugin\IesResourcePlugin.csproj">
+      <Project>{89FDF735-BFEA-4442-8F3E-EAAFAB8B383D}</Project>
+      <Name>IesResourcePlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\LaunchPlatformPlugin\LaunchPlatformPlugin.csproj">
+      <Project>{7F280BF3-F794-4715-9D32-770D36454B8C}</Project>
+      <Name>LaunchPlatformPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\LocalizedStringPlugin\LocalizedStringPlugin.csproj">
+      <Project>{9CECA009-83F2-4667-98C5-C6C2204FC56B}</Project>
+      <Name>LocalizedStringPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\LuaPlugin\LuaPlugin.csproj">
+      <Project>{9F7D3869-6036-4A87-A690-47A79462589A}</Project>
+      <Name>LuaPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\MeshSetPlugin\MeshSetPlugin.csproj">
+      <Project>{31FB80CC-D822-4FBF-98CF-9E987AC71817}</Project>
+      <Name>MeshSetPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\ObjectVariationPlugin\ObjectVariationPlugin.csproj">
+      <Project>{0F593023-2F5C-443C-B36D-D3C978051006}</Project>
+      <Name>ObjectVariationPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\ReferencesPlugin\ReferencesPlugin.csproj">
+      <Project>{B1FE3166-BBD2-4112-8618-1C5587E32CC4}</Project>
+      <Name>ReferencesPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\RefreshMeshVariationsPlugin\RefreshMeshVariationsPlugin.csproj">
+      <Project>{D5F78564-2D21-46A7-8B55-A6A791517AF1}</Project>
+      <Name>RefreshMeshVariationsPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\RootInstanceEntriesPlugin\RootInstanceEntriesPlugin.csproj">
+      <Project>{FE2D780C-8FBC-4797-9ACD-05DE2507F1AA}</Project>
+      <Name>RootInstanceEntriesPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\SoundEditorPlugin\SoundEditorPlugin.csproj">
+      <Project>{5FDD1243-084E-42DC-99BB-394A169D988F}</Project>
+      <Name>SoundEditorPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\SvgImagePlugin\SvgImagePlugin.csproj">
+      <Project>{AC8B2062-B0A3-4ED0-87C9-D25F3BC77D98}</Project>
+      <Name>SvgImagePlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\TexturePlugin\TexturePlugin.csproj">
+      <Project>{A5C604C2-F88C-47D8-995D-FE15266EDD0E}</Project>
+      <Name>TexturePlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\TypeExplorerPlugin\TypeExplorerPlugin.csproj">
+      <Project>{7C21EF26-CE4F-4FB0-812E-6862A9CDA7A3}</Project>
+      <Name>TypeExplorerPlugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Plugins\VersionDataPlugin\VersionDataPlugin.csproj">
+      <Project>{29189DBC-1D9C-4760-960E-805B60211401}</Project>
+      <Name>VersionDataPlugin</Name>
+    </ProjectReference>
   </ItemGroup>
   <ItemGroup>
     <Resource Include="AppIcon.ico" />
